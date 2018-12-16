@@ -1,5 +1,4 @@
 # K线色彩定义
- 
 ##  红色
           * RED
           * COLORRED
